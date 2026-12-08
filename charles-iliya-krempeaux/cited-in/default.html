@@ -81,6 +81,50 @@
 		<p>
 			Klie, Markus. <em>The evolution of the world wide web: The role of bidirectional linking.</em> Diss. Thesis Hochschule Bremerhaven, 2015.
 		</p>
+		<blockquote>
+			<p>
+				This use of the <code>REL</code> and <code>REV</code> attribute allows us to express bidirectional semantics using only one already existing property as shown in figure 6.3.
+				In that way, we have found a way to affirm the claim <em>Romeo and Juliet was written by Marlowe</em> with a complementary claim <em>Marlowe wrote Romeo and Juliet</em>.
+				The <code>REV</code> attribute comes in handy for affirming facts on the Web, but it is no longer available in the most recent version of HTML (cf. [HTML5-links]).
+				Ian Hickson, who as member of the WHATWG maintains HTML as a “living standard” (cf. [HTML-living-standard]), explained its removal on the public WHATWG mailing list:
+			</p>
+			<blockquote>
+				<p>
+					“Basically, nearly nobody was using it [the REV attribute], and almost all those that were using it incorrectly. This indicates that there is a problem.” [WHATWG-06a]
+				</p>
+			</blockquote>
+			<p>
+				This reasoning was not left without opposition.
+				<mark>Charles Iliya Krempeaux</mark> replied to the above message:
+			</p>
+			<blockquote>
+				<p>
+					[I]f I wanted to claim that I’m a member of [the Microformats.org group], then I could put a Microformats badge on my blog, and link it to the Microformats.org Web site.
+				</p>
+				<pre><code>
+&lt;a rev="member" href="http://microformats.org/"&gt; [...]&lt;/a&gt;
+				</code></pre>
+				<p>
+					[...], but anyone can put a badge like that on their site.
+					How do you know you can trust that? Well, what if the Microformats.org Web site had a members page, and linked to all their members, including my blog with the following:
+				</p>
+				<pre><code>
+&lt;a rel="member" href="http://changelog.ca/"&gt;<mark>Charles Iliya Krempeaux</mark>&lt;/a&gt;
+				</code></pre>
+				<p>
+					Well then we’d know that we trust this relation, because we have the same relation being asserted both ways.” [WHATWG-06b]
+				</p>
+			</blockquote>
+			<p>
+				The author of this thesis strongly supports <mark>Krempeaux</mark>’ argumentation to continue the support of the HTML REV attribute, for this is required in order to affirm an already existing relation without having to declare a complementary property.
+			</p>
+			<p>
+				[…]
+			</p>
+			<p>
+				[WHATWG-06b] <mark>Charles Iliya Krempeaux</mark>. “Where did the ”rev” attribute go?” July 5, 2016. url: https://lists.w3.org/Archives/Public/public-whatwg-archive/2006Jul/0037.html.
+			</p>
+		</blockquote>
 	</section>
 	<section>
 		<h1>(2014) "newvideo."</h1>
@@ -113,6 +157,11 @@
 		<p>
 			Gojda, Ondřej. <em>Advertising on Internet.</em> MS thesis. Česká zemědělská univerzita v Praze, Provozně ekonomická fakulta, 2012.
 		</p>
+		<blockquote>
+			<p>
+				[8] B. <mark>Charles Iliya Krempeaux</mark>, “Advertising,” 2006. [Online]. Available: http://changelog.ca/image/cache/first-banner-ad.jpeg. [Accessed 2011].
+			</p>
+		</blockquote>
 	</section>
 </article>
 </main>
